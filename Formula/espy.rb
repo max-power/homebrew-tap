@@ -1,8 +1,8 @@
 class Espy < Formula
   desc "Flash, back up and monitor ESP32 boards"
   homepage "https://github.com/max-power/espy"
-  url "https://github.com/max-power/espy/archive/refs/tags/v0.2.3.tar.gz"
-  sha256 "eeac37e97c2f5c02440d740a6284bb2b2989ff3614d8968eb92f4303cb9b9a72"
+  url "https://github.com/max-power/espy/archive/refs/tags/v0.2.4.tar.gz"
+  sha256 "cd9a0684262ccde3e6eedb311c727964918beeef69133799583e9a41b0413b2e"
   license "MIT"
   head "https://github.com/max-power/espy.git", branch: "main"
 
